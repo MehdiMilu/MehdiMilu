@@ -181,6 +181,31 @@ filter:blur(22px);animation:ambientFlow 26s ease-in-out infinite alternate}
 @media(max-width:700px){.hobby-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.hobby-gallery img{height:125px}.funding-row img{max-width:150px;height:36px}}
 @media(prefers-reduced-motion:reduce){body:before,.hero{animation:none!important}}
 
+
+/* Portrait framing refinements */
+.hobby-gallery figure:nth-child(2) img{object-position:center 18%}
+.research-photo-row .research-photo:nth-child(2) img{object-position:center 4%}
+
+/* Living aurora wallpaper: slow-moving, photographic-feeling light rather than a static gradient */
+body{background-color:#f5f9fc}
+body:after{content:"";position:fixed;inset:-25%;z-index:-2;pointer-events:none;opacity:.18;
+background:
+radial-gradient(ellipse 42% 24% at 15% 28%,rgba(45,190,218,.5),transparent 72%),
+radial-gradient(ellipse 38% 26% at 78% 24%,rgba(110,126,230,.38),transparent 72%),
+radial-gradient(ellipse 48% 28% at 55% 78%,rgba(45,190,157,.32),transparent 72%);
+filter:blur(35px);transform:translate3d(0,0,0);animation:auroraDrift 32s ease-in-out infinite alternate}
+@keyframes auroraDrift{
+0%{transform:translate3d(-2%,1%,0) rotate(-2deg) scale(1)}
+50%{transform:translate3d(1%,-2%,0) rotate(1deg) scale(1.06)}
+100%{transform:translate3d(2%,1%,0) rotate(3deg) scale(1.02)}
+}
+.hero:before{background:
+radial-gradient(ellipse at 18% 68%,rgba(73,207,197,.28),transparent 32%),
+radial-gradient(ellipse at 78% 25%,rgba(106,185,255,.32),transparent 30%),
+radial-gradient(ellipse at 55% 90%,rgba(150,122,238,.22),transparent 36%);
+animation:glowDrift 15s ease-in-out infinite alternate}
+@media(prefers-reduced-motion:reduce){body:after,.hero:before{animation:none!important}}
+
 </style></head><body>
 <header class="site-header"><div class="container nav"><a class="brand" href="#home" aria-label="Home"><img src="assets/mehdi-profile.png" alt="Profile photograph" class="brand-avatar"></a><nav class="nav-links"><a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a><a href="#leadership">Leadership</a><a href="#conferences">Conferences</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav></div></header>
 <main>
