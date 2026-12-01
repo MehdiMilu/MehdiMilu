@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eaf6ff">
 <meta name="description" content="Mehdi Hassan Milu, chemical engineer, Erasmus Mundus graduate, researcher and international student leader.">
 <title>Mehdi Hassan Milu | Academic, Research & Leadership Portfolio</title>
 <style>
@@ -11,7 +12,7 @@
 .hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(125deg,#0b243c 0%,#10445d 48%,#176b87 100%);color:white;padding:78px 0 75px;min-height:560px}
 .hero:before{content:"";position:absolute;inset:-25%;z-index:-1;background:radial-gradient(ellipse at 18% 68%,#49cfc533,transparent 30%),radial-gradient(ellipse at 78% 25%,#66b9ff38,transparent 28%),radial-gradient(ellipse at 55% 90%,#149bbe44,transparent 35%);filter:blur(15px);animation:glowDrift 18s ease-in-out infinite alternate}
 .hero:after{content:"";position:absolute;z-index:-1;pointer-events:none;inset:auto -10% -90px;height:280px;opacity:.4;background-repeat:repeat-x;background-size:1200px 280px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 280'%3E%3Cpath d='M0 95 C150 5 280 185 430 100 S710 5 860 95 S1060 185 1200 75 L1200 280 L0 280Z' fill='%2358c7d4' fill-opacity='.16'/%3E%3Cpath d='M0 145 C180 50 300 230 500 140 S790 45 980 140 S1100 185 1200 120' fill='none' stroke='%238be4df' stroke-opacity='.45' stroke-width='2'/%3E%3Cpath d='M0 185 C170 100 310 255 510 185 S820 100 1010 185 S1130 220 1200 165' fill='none' stroke='%2397d9ff' stroke-opacity='.35' stroke-width='1.5'/%3E%3C/svg%3E");animation:waveSlide 24s linear infinite}
-@keyframes waveSlide{from{background-position:0 0}to{background-position:1200px 0}}@keyframes glowDrift{0%{transform:translate(-2%,1%) scale(1)}100%{transform:translate(3%,-2%) scale(1.08)}}
+@keyframes bokehDrift{0%{background-position:0 0,0 0,0 0,0 0,center}100%{background-position:35px -22px,-28px 30px,24px -35px,-18px 26px,center}}@keyframes glowDrift{0%{transform:translate(-2%,1%) scale(1)}100%{transform:translate(3%,-2%) scale(1.08)}}
 .hero-grid{display:grid;grid-template-columns:1.45fr .75fr;gap:54px;align-items:center;position:relative;z-index:1}.eyebrow,.kicker{text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:850;color:var(--teal)}.hero .eyebrow{color:#9fe3d6}
 .hero h1{font-size:clamp(2.5rem,5.8vw,4.55rem);line-height:1.04;letter-spacing:-.055em;margin:15px 0;color:#fff}.hero .sub{font-size:1.02rem;color:#c5e0e9;font-weight:650}.hero p{font-size:1.04rem;max-width:730px;color:#e5eef4}
 .quote{max-width:680px;margin:20px 0 0;padding:11px 16px;border-left:3px solid #9fe3d6;background:#ffffff12;color:#f1f8fb;font-style:italic}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.button{display:inline-block;padding:11px 19px;border-radius:7px;font-weight:750;background:#fff;color:var(--navy)}.button.secondary{border:1px solid #b9d5e1;color:#fff;background:transparent}
@@ -31,19 +32,145 @@
 .logo-image{display:block;width:100%;height:58px;object-fit:contain;object-position:center;margin:0 auto 8px}
 .logo-card{min-height:145px}
 .logo-card .logo-image{max-width:210px}
-.org-logo{width:100%;height:54px;object-fit:contain;object-position:left center;max-width:165px}
-.card-top .org-logo{width:88px;flex:0 0 88px;margin:0}
+.org-logo{display:block;width:100%;height:58px;object-fit:contain;object-position:left center;max-width:175px;background:#fff;padding:3px}
+.card-top .org-logo{width:96px;height:58px;flex:0 0 96px;margin:0;object-position:center}
 .logo-card img, .card img{background:#fff}
-.logo-fallback{display:none}
-.event-bullets{margin:0;padding-left:22px}
+.partner-logos{display:flex;align-items:center;justify-content:flex-start;gap:28px;flex-wrap:wrap;margin:14px 0 0;padding:12px 14px;border-top:1px solid var(--line)}.partner-logos .org-logo{width:auto;max-width:190px;height:52px;object-fit:contain;object-position:center;background:#fff;padding:2px}.partner-logos img{flex:0 1 190px}
+.logo-fallback{display:none}.ipma-wordmark{width:96px;flex:0 0 96px;height:54px;display:flex;align-items:center;justify-content:center;color:#173b57;font-weight:950;font-size:1.55rem;letter-spacing:-.08em;border:2px solid #173b57;border-radius:8px;background:linear-gradient(135deg,#fff,#edf4f7)}.ipma-wordmark span{font-size:.55rem;align-self:flex-start;margin-top:12px;margin-left:2px}
+.event-bullets{margin:0;padding-left:24px;text-align:left;list-style-position:outside;max-width:100%}
 .event-bullets li{margin:0 0 15px;padding-left:4px;color:var(--muted)}
 .event-bullets strong{color:var(--navy)}
+
+.root-event{display:flex;align-items:flex-start;gap:14px;padding-left:4px}.root-logos{display:flex;align-items:center;gap:10px;flex:0 0 245px;flex-wrap:wrap}.root-logos img{width:54px;height:54px;object-fit:contain}.root-wordmark{display:flex;flex-direction:column;line-height:1.05;color:#123e60;border-left:3px solid #2a9d8f;padding-left:9px}.root-wordmark b{font-size:1.45rem;letter-spacing:-.06em}.root-wordmark small{font-size:.58rem;max-width:90px;font-weight:700}.otc-wordmark{font-size:.54rem;line-height:1.15;letter-spacing:.04em;color:#173b57;border-left:1px solid #cbd5df;padding-left:8px}.otc-wordmark strong{color:#168d9a}@media(max-width:650px){.root-event{display:block}.root-logos{margin-bottom:10px;flex-basis:auto}}
+
+
+/* Portfolio visual refresh: luminous, welcoming and research-led */
+:root{
+ --navy:#102b46;--blue:#176b91;--teal:#159b9a;--ink:#20384e;--muted:#60778c;
+ --paper:#f1f8fc;--line:#dce8f0;--coral:#f08a72;--violet:#8b83d8;--sky:#64b8e8;
+}
+html{background:#f8fcff}
+body{background:linear-gradient(180deg,#f9fdff 0%,#f4f9fd 48%,#fbfcff 100%);}
+/* Soft animated light wallpaper behind the whole page */
+body:before{content:"";position:fixed;inset:-18%;z-index:-1;pointer-events:none;opacity:.72;
+ background:radial-gradient(ellipse at 12% 18%,rgba(100,184,232,.23),transparent 25%),
+ radial-gradient(ellipse at 82% 16%,rgba(139,131,216,.17),transparent 24%),
+ radial-gradient(ellipse at 76% 72%,rgba(21,155,154,.13),transparent 26%),
+ radial-gradient(ellipse at 20% 82%,rgba(240,138,114,.10),transparent 23%);
+ background-size:130% 130%;animation:wallpaperFloat 28s ease-in-out infinite alternate;}
+@keyframes wallpaperFloat{0%{transform:translate3d(-1.5%,0,0) scale(1);filter:hue-rotate(0)}100%{transform:translate3d(1.5%,-1%,0) scale(1.04);filter:hue-rotate(12deg)}}
+.site-header{background:rgba(249,253,255,.82);border-bottom:1px solid rgba(183,207,224,.65);box-shadow:0 8px 30px rgba(24,62,90,.055)}
+.brand{display:flex;align-items:center;gap:10px;font-size:.98rem;letter-spacing:.025em}
+.brand:before{content:"M";display:grid;place-items:center;width:34px;height:34px;border-radius:11px;color:#fff;background:linear-gradient(135deg,#176b91,#24aaa2 58%,#8b83d8);box-shadow:0 5px 14px #176b9130;font-size:.86rem}
+.nav-links a{padding:8px 10px;border-radius:9px;transition:background .2s,color .2s}
+.nav-links a:hover{background:#e5f4fb;color:#087e91}
+.hero{min-height:620px;padding:92px 0 86px;background:linear-gradient(122deg,#0b2743 0%,#124f6d 46%,#167f91 100%);}
+.hero:before{inset:-30%;background:radial-gradient(ellipse at 18% 28%,rgba(104,207,228,.32),transparent 28%),radial-gradient(ellipse at 76% 24%,rgba(164,155,255,.28),transparent 26%),radial-gradient(ellipse at 70% 82%,rgba(61,205,177,.22),transparent 32%),radial-gradient(ellipse at 28% 90%,rgba(255,174,144,.18),transparent 27%);filter:blur(20px);animation:glowDrift 20s ease-in-out infinite alternate}
+.hero:after{inset:0;left:auto;right:-8%;bottom:-6%;width:48%;height:112%;opacity:.48;background-repeat:no-repeat;background-size:contain;background-position:center;background-image:radial-gradient(circle at 50% 50%,transparent 0 23%,rgba(172,236,255,.20) 23.2% 23.5%,transparent 23.8% 35%,rgba(172,236,255,.16) 35.2% 35.5%,transparent 35.8% 47%,rgba(172,236,255,.12) 47.2% 47.5%,transparent 47.8%);animation:orbitGlow 32s linear infinite}
+@keyframes orbitGlow{to{transform:rotate(360deg)}}
+.hero h1{max-width:780px;font-size:clamp(2.8rem,6.1vw,5.1rem);text-wrap:balance}
+.hero .sub{font-size:1.08rem;line-height:1.65;color:#d0f0f3}
+.hero p{line-height:1.8}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 13px;border:1px solid #b9f1e944;border-radius:40px;background:#ffffff10;backdrop-filter:blur(8px);color:#b9f1e9!important;letter-spacing:.13em}
+.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:#76e3c9;box-shadow:0 0 13px #76e3c9;}
+.quote{border-left-color:#77e1d0;background:linear-gradient(90deg,#ffffff16,#ffffff08);border-radius:0 12px 12px 0;padding:14px 18px}
+.button{border-radius:999px;padding:13px 22px;box-shadow:0 8px 24px #001c2e30;transition:transform .2s,box-shadow .2s}
+.button:hover{transform:translateY(-3px);box-shadow:0 13px 30px #001c2e45;color:var(--navy)}
+.button.secondary{border-radius:999px;background:#ffffff0b}
+.portrait-frame{position:relative;padding:10px;border-radius:28px;background:linear-gradient(145deg,#ffffff50,#ffffff08);border:1px solid #ffffff70;box-shadow:0 26px 75px #00182b70;transform:rotate(0deg)}
+.portrait-frame:before{content:"";position:absolute;inset:-12px;border:1px solid #b8f1eb55;border-radius:34px;transform:rotate(5deg);z-index:-1}
+.portrait{width:270px;height:320px;border-radius:20px;box-shadow:0 12px 35px #001b2e45}
+.section{position:relative;padding:82px 0}
+.section.alt{background:linear-gradient(130deg,rgba(233,246,252,.82),rgba(245,243,255,.75) 55%,rgba(235,249,247,.82));border-top:1px solid #e3eef4;border-bottom:1px solid #e3eef4}
+.section-head{margin-bottom:36px}
+.kicker{display:inline-block;color:#087f89;letter-spacing:.18em}
+.section h2{max-width:850px;font-size:clamp(2rem,4vw,2.8rem);text-wrap:balance}
+.section h2:after{content:"";display:block;width:62px;height:4px;border-radius:6px;margin-top:16px;background:linear-gradient(90deg,#1b9c9b,#66b8e8,#9589dc)}
+.lead{line-height:1.8}
+.card{position:relative;overflow:hidden;border:1px solid rgba(205,224,235,.9);border-radius:18px;padding:24px;background:rgba(255,255,255,.88);box-shadow:0 12px 35px rgba(24,62,90,.065);backdrop-filter:blur(8px)}
+.card:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#1b9c9b,#66b8e8,#9589dc)}
+.card:nth-child(3n+2):before{background:linear-gradient(90deg,#f0a184,#e9c66c,#8b83d8)}
+.card:nth-child(3n):before{background:linear-gradient(90deg,#5fbca8,#64b8e8,#7e9de0)}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(24,62,90,.13);border-color:#b9dbe9}
+.card h3{font-size:1.08rem;line-height:1.35}
+.card p{line-height:1.75}
+.card-top{align-items:center}
+.mark{background:linear-gradient(135deg,#def7f2,#e3f1ff 60%,#f0eaff);color:#176b91;border:1px solid #d5e9f1}
+.logo-card{border-radius:17px;min-height:155px;box-shadow:0 10px 28px rgba(24,62,90,.055);transition:transform .2s,box-shadow .2s}
+.logo-card:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(24,62,90,.11)}
+.logo-image{height:64px}
+.timeline{border-left:2px solid #9edbd5}
+.item:before{background:linear-gradient(135deg,#1b9c9b,#66b8e8);box-shadow:0 0 0 4px #e6f6f5}
+.tag{background:linear-gradient(135deg,#e1f6f3,#e7f2fc);border:1px solid #d2eae9;color:#176477;padding:8px 13px;transition:transform .2s,background .2s}
+.tag:hover{transform:translateY(-2px);background:#d6f1ed}
+.event-bullets{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;padding:0;list-style:none}
+.event-bullets li{position:relative;margin:0;padding:19px 20px 19px 45px;border:1px solid #dce8f0;border-radius:15px;background:rgba(255,255,255,.88);box-shadow:0 8px 24px rgba(24,62,90,.05);line-height:1.7}
+.event-bullets li:before{content:"✦";position:absolute;left:18px;top:18px;color:#159b9a;font-size:1.05rem}
+.event-bullets strong{color:#123c5b}
+.contact{position:relative;overflow:hidden;background:linear-gradient(120deg,#0c2945,#135a75 58%,#167e87);}
+.contact:before{content:"";position:absolute;inset:-40%;pointer-events:none;background:radial-gradient(ellipse at 20% 30%,#66d4c733,transparent 28%),radial-gradient(ellipse at 85% 70%,#9b9af044,transparent 30%);animation:glowDrift 20s ease-in-out infinite alternate}
+.contact .container{position:relative}
+.footer{background:#f7fbfe}
+/* Gentle entrance, disabled automatically for reduced-motion preferences */
+@keyframes riseIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.card,.logo-card,.event-bullets li{animation:riseIn .65s both}
+.card:nth-child(2),.logo-card:nth-child(2){animation-delay:.06s}.card:nth-child(3),.logo-card:nth-child(3){animation-delay:.12s}.card:nth-child(4),.logo-card:nth-child(4){animation-delay:.18s}
+@media(max-width:850px){.hero{min-height:unset;padding:68px 0}.hero:after{width:70%;opacity:.25}.portrait{width:220px;height:260px}.event-bullets{grid-template-columns:1fr}}
+@media(max-width:560px){.section{padding:58px 0}.hero{padding:48px 0}.hero h1{font-size:2.55rem}.nav-links{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:5px}.nav-links a{white-space:nowrap}.logo-grid{gap:10px}.logo-card{padding:12px;min-height:140px}.card{padding:20px}}
+@media(prefers-reduced-motion:reduce){body:before,.hero:before,.hero:after,.contact:before,.card,.logo-card,.event-bullets li{animation:none!important}}
+
+
+/* Personal portfolio refinements */
+.brand{display:inline-flex;align-items:center;gap:10px;font-size:.92rem;white-space:nowrap}
+.brand-avatar{width:38px;height:38px;object-fit:cover;object-position:center 28%;border-radius:50%;border:2px solid #d6edf5;box-shadow:0 2px 9px #102a4322}
+.section{padding:54px 0}
+.section-head{margin-bottom:22px}
+.two-col{gap:30px}
+.journey-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-top:28px}
+.journey-gallery figure{margin:0;overflow:hidden;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 7px 22px #102a4310}
+.journey-gallery img{display:block;width:100%;height:150px;object-fit:cover;transition:transform .35s ease}
+.journey-gallery figure:hover img{transform:scale(1.045)}
+.journey-gallery figcaption{padding:9px 12px;font-size:.82rem;font-weight:650;color:var(--navy)}
+@media(max-width:760px){.section{padding:42px 0}.journey-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.journey-gallery img{height:135px}.brand{font-size:.82rem}.brand-avatar{width:34px;height:34px}}
+@media(max-width:440px){.journey-gallery{gap:9px}.journey-gallery img{height:112px}.journey-gallery figcaption{font-size:.75rem;padding:8px}}
+
+
+.research-photo-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px;margin-bottom:12px}
+.research-photo{position:relative;height:180px;overflow:hidden;border-radius:15px;box-shadow:0 8px 24px #102a4315}
+.research-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.research-photo span{position:absolute;left:12px;bottom:12px;background:#102a43d9;color:#fff;padding:6px 11px;border-radius:30px;font-size:.8rem;font-weight:650}
+@media(max-width:600px){.research-photo-row{grid-template-columns:1fr}.research-photo{height:155px}}
+
+
+/* Final visual polish */
+:root{scroll-behavior:smooth}
+.section{padding-top:48px;padding-bottom:48px}
+.section-head{margin-bottom:20px}
+.card{border-radius:16px;box-shadow:0 9px 28px rgba(18,45,75,.09)}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(18,45,75,.14)}
+.journey-gallery figure,.research-photo{border-radius:16px}
+.research-photo-row .research-photo:nth-child(2) img{object-position:center 22%}
+.hobby-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.hobby-gallery figure{margin:0;overflow:hidden;border-radius:15px;background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(18,45,75,.09)}
+.hobby-gallery img{display:block;width:100%;height:160px;object-fit:cover;transition:transform .35s ease}
+.hobby-gallery figure:hover img{transform:scale(1.045)}
+.hobby-gallery figcaption{padding:9px 12px;font-size:.82rem;font-weight:650;color:var(--navy)}
+#interests{padding-top:44px;padding-bottom:50px}
+@media(max-width:700px){.section{padding-top:38px;padding-bottom:38px}.hobby-gallery{grid-template-columns:1fr 1fr}.hobby-gallery img{height:130px}}
+@media(max-width:440px){.hobby-gallery{gap:9px}.hobby-gallery img{height:110px}.hobby-gallery figcaption{font-size:.74rem;padding:8px}}
+
 </style></head><body>
-<header class="site-header"><div class="container nav"><a class="brand" href="#home">MEHDI HASSAN MILU</a><nav class="nav-links"><a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a><a href="#leadership">Leadership</a><a href="#conferences">Conferences</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav></div></header>
+<header class="site-header"><div class="container nav"><a class="brand" href="#home"><img src="assets/mehdi-profile.png" alt="" class="brand-avatar"><span>MEHDI HASSAN MILU</span></a><nav class="nav-links"><a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a><a href="#leadership">Leadership</a><a href="#conferences">Conferences</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav></div></header>
 <main>
 <section class="hero" id="home"><div class="container hero-grid"><div><div class="eyebrow">Academic · Research · Leadership Portfolio</div><h1>Welcome to My Academic &amp; Research Portfolio</h1><p class="sub">Mehdi Hassan Milu<br>Chemical Engineer | Erasmus Mundus Graduate | Researcher | International Student Leader</p><p>I am an early-career chemical engineer and Erasmus Mundus graduate with an international academic and research background across Europe. My work and interests connect catalysis, materials science, environmental chemistry and circular economy, alongside active engagement in student representation, international collaboration and community leadership.</p><div class="quote">“Life probably won't take you where you think you want to go, and that's ok!”</div><div class="actions"><a class="button" href="#research">Explore my research</a><a class="button secondary" href="#contact">Let's connect</a></div></div><div class="profile-wrap"><div class="portrait-frame"><img class="portrait" src="assets/mehdi-profile.png" alt="Professional portrait of Mehdi Hassan Milu"></div></div></div></section>
 
-<section class="section" id="about"><div class="container two-col"><div><div class="kicker">About me</div><h2>Research, leadership and international engagement</h2></div><div><p class="lead">My academic journey has taken me from Bangladesh to Hungary, the Czech Republic, Spain and Finland. I hold a BSc in Chemical Engineering from the University of Debrecen and completed the Erasmus Mundus Joint Master’s in Technology and Management for Circular Economy (IMATEC), specialising in the Technology track.</p><p>Alongside my research experience in catalytic methane oxidation, adsorption and environmental analysis, I have taken on leadership and representative roles in international student communities. I enjoy building connections, coordinating people and ideas, and contributing to discussions on education, sustainability and European cooperation.</p></div></div></section>
+<section class="section" id="about"><div class="container two-col"><div><div class="kicker">About me</div><h2>Research, leadership and international engagement</h2></div><div><p class="lead">My academic path has been shaped by curiosity, movement and the opportunity to learn across borders. It began with Chemical Engineering at the University of Debrecen in Hungary and continued through the Erasmus Mundus Joint Master’s in Technology and Management for Circular Economy (IMATEC), with studies in the Czech Republic, Spain and Finland.</p><p>Along the way, I moved from core engineering principles into research on catalysts, adsorption and environmental processes. Laboratory work, field-based learning and international collaboration have taught me to connect technical questions with practical challenges. Beyond research, I enjoy bringing people together through student representation, project coordination and academic exchange.</p></div></div>
+<div class="journey-gallery" aria-label="Snapshots from research and international experiences">
+  <figure><img src="assets/marine-fieldwork.webp" alt="Hands-on marine technology fieldwork on a research vessel"><figcaption>Marine technology fieldwork</figcaption></figure>
+  <figure><img src="assets/research-workshop.webp" alt="Working with a technical research prototype"><figcaption>Hands-on research</figcaption></figure>
+  <figure><img src="assets/research-demo.webp" alt="Demonstrating a technical system during a workshop"><figcaption>Technical demonstration</figcaption></figure>
+  <figure><img src="assets/european-parliament.webp" alt="International engagement at the European Parliament"><figcaption>European engagement</figcaption></figure>
+</div></div></section>
 
 <section class="section alt" id="education"><div class="container"><div class="section-head"><div class="kicker">Education</div><h2>Academic background</h2><p class="lead">An international joint master's programme delivered across three European universities, following undergraduate training in chemical engineering.</p></div>
 <div class="timeline"><div class="item"><h3>Erasmus Mundus Joint Master’s in Technology and Management for Circular Economy (IMATEC)</h3><div class="meta">2024–2026 | Technology Track</div><p>Joint programme delivered by the University of Chemistry and Technology, Prague (Czech Republic), the University of Oviedo (Spain), and Åbo Akademi University (Finland). Focus areas included circular economy, sustainable technologies and chemical and process engineering.</p></div><div class="item"><h3>BSc in Chemical Engineering</h3><div class="meta">University of Debrecen, Hungary</div><p>Stipendium Hungaricum Scholar, Government of Hungary, administered by the Tempus Public Foundation.</p></div></div>
@@ -52,40 +179,53 @@
 <div class="logo-card"><img class="logo-image" src="https://serviciosext.uniovi.es/video/ColegiosMayores/Altamira/images/Logo%20Universidad%20de%20Oviedo%20centrado.png" alt="University of Oviedo logo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="logo-badge logo-fallback">UO</div><strong>University of Oviedo<br>Spain</strong></div>
 <div class="logo-card"><img class="logo-image" src="https://www.abo.fi/wp-content/uploads/2019/09/AboAkademiUniversity.png" alt="Åbo Akademi University logo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="logo-badge logo-fallback">ÅA</div><strong>Åbo Akademi University<br>Finland</strong></div>
 <div class="logo-card"><img class="logo-image" src="https://static.wixstatic.com/media/f63bda_d886cd14c1e440a7adb67640d1592246~mv2.jpg/v1/fill/w_1280%2Ch_853%2Cal_c%2Cq_85/photo_2026-04-09_12-58-27.jpg" alt="University of Debrecen emblem" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="logo-badge logo-fallback">UD</div><strong>University of Debrecen<br>Hungary</strong></div>
-</div><p style="font-size:.78rem;color:var(--muted)">Institutional logos are included for identification. Their display does not imply endorsement or sponsorship.</p>
+</div>
 </div></section>
 
 <section class="section" id="research"><div class="container"><div class="section-head"><div class="kicker">Research experience</div><h2>Research projects</h2><p class="lead">My research experience spans catalyst development, adsorption studies and environmental analysis.</p></div><div class="grid">
-<article class="card"><div class="card-top"><img class="org-logo" src="https://www.abo.fi/wp-content/uploads/2019/09/AboAkademiUniversity.png" alt="Åbo Akademi University logo" onerror="this.style.display='none'"><div><h3>Direct oxidation of methane to methanol</h3><div class="meta">Master’s thesis | Åbo Akademi University, Finland</div></div></div><p>Investigated liquid-phase direct oxidation of methane using copper-modified microporous and mesoporous materials, including SBA-15, Al-SBA-15, MCM-41 and Al-MCM-41. Characterisation included XRD, BET, FTIR, UV-Vis, TEM, SEM-EDX, H₂-TPR, solid-state NMR and HPLC.</p><div class="meta" style="margin-top:12px">Research funding: Research Council of Finland</div><img class="org-logo" src="https://www.helsinki.fi/assets/drupal/styles/16_10_fallback/s3/media-image/Research%20Council%20of%20Finland%20logo.jpg.jpeg?h=7652de0f&amp;itok=3UwF8SPQ" alt="Research Council of Finland logo" onerror="this.style.display='none'"></article>
-<article class="card"><div class="card-top"><img class="org-logo" src="https://media.licdn.com/dms/image/sync/v2/D5627AQGBU6mLEnhRGA/articleshare-shrink_800/articleshare-shrink_800/0/1719411251924?e=2147483647&amp;t=UYiSciA-60qw12iAVpcX0ZddB-keCWb1AYIQ6GNya7Y&amp;v=beta" alt="FTMC logo" onerror="this.style.display='none'"><div><h3>Metal-ion adsorption onto PET nanoplastics</h3><div class="meta">Research internship | FTMC, Lithuania</div></div></div><p>Studied europium and cobalt adsorption onto PET nanoplastics using batch sorption experiments and gamma spectrometry, investigating pH effects, kinetics and adsorption isotherms.</p></article>
-<article class="card"><div class="card-top"><img class="org-logo" src="https://www.developmentaid.org/files/organizationLogos/cogersa-432131.jpg" alt="COGERSA logo" onerror="this.style.display='none'"><div><h3>Total cyanide analysis in wastewater</h3><div class="meta">Internship | COGERSA, Asturias, Spain</div></div></div><p>Contributed to analytical method development and assessment for determining total cyanide in wastewater.</p></article>
+<article class="card"><div class="card-top"><img class="org-logo" src="https://www.abo.fi/wp-content/uploads/2019/09/AboAkademiUniversity.png" alt="Åbo Akademi University logo" onerror="this.style.display='none'"><div><h3>Direct oxidation of methane to methanol</h3><div class="meta">Final Master’s Thesis | Åbo Akademi University, Finland</div></div></div><p>Investigated liquid-phase direct oxidation of methane using copper-modified microporous and mesoporous materials, including SBA-15, Al-SBA-15, MCM-41 and Al-MCM-41. Characterisation included XRD, BET, FTIR, UV-Vis, TEM, SEM-EDX, H₂-TPR, solid-state NMR and HPLC.</p><div class="meta" style="margin-top:12px">Research funding: Research Council of Finland</div><img class="org-logo" src="https://www.helsinki.fi/assets/drupal/styles/16_10_fallback/s3/media-image/Research%20Council%20of%20Finland%20logo.jpg.jpeg?h=7652de0f&amp;itok=3UwF8SPQ" alt="Research Council of Finland logo" onerror="this.style.display='none'"></article>
+<article class="card"><div class="card-top"><img class="org-logo" src="https://media.licdn.com/dms/image/sync/v2/D5627AQGBU6mLEnhRGA/articleshare-shrink_800/articleshare-shrink_800/0/1719411251924?e=2147483647&amp;t=UYiSciA-60qw12iAVpcX0ZddB-keCWb1AYIQ6GNya7Y&amp;v=beta" alt="FTMC logo" onerror="this.style.display='none'"><div><h3>Metal-ion adsorption onto PET nanoplastics</h3><div class="meta">Research Intern | FTMC, Lithuania</div></div></div><p>Studied europium and cobalt adsorption onto PET nanoplastics using batch sorption experiments and gamma spectrometry, investigating pH effects, kinetics and adsorption isotherms.</p></article>
+<article class="card"><div class="card-top"><img class="org-logo" src="https://images.seeklogo.com/logo-png/33/1/cogersa-logo-png_seeklogo-334791.png" alt="COGERSA wheel logo" onerror="this.style.display='none'"><div><h3>Total cyanide detection in wastewater</h3><div class="meta">R&amp;D Intern | COGERSA, Asturias, Spain</div></div></div><p>Worked on analytical method development and assessment for total cyanide detection in wastewater, contributing to environmental monitoring and wastewater analysis.</p></article>
+<article class="card"><div class="card-top"><img class="org-logo" src="https://www.for2440.uni-rostock.de/storages/uni-rostock/Alle_MNF/Physik_For2440/Affiliation_Logos/LogoUR.JPG" alt="University of Rostock logo" onerror="this.style.display='none'"><div><h3>RoOT 2025, Rostock Ocean Technology Summer School</h3><div class="meta">Summer School Participant | University of Rostock, Germany</div></div></div><p>Participated in an interdisciplinary summer school focused on ocean technology, with practical and collaborative activities in subsea sampling and analysis techniques, data acquisition, and machine-learning approaches.</p><div class="meta" style="margin-top:12px">Organised around the Ocean Technology Campus Rostock</div><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:10px"><span class="root-wordmark"><b>RoOT</b><small>Rostock Ocean Technology</small></span><span class="otc-wordmark">OCEAN TECHNOLOGY<br><strong>CAMPUS ROSTOCK</strong></span><span class="otc-wordmark">CLUSTERS 4 FUTURE<br><strong>Next generation innovation networks</strong></span></div><p class="meta" style="margin-top:12px">Funding acknowledgement: Federal Ministry of Research, Technology and Space, Germany.</p></article>
 </div></div></section>
+
+<div class="container research-photo-row">
+  <div class="research-photo"><img src="assets/conference-presentation.webp" alt="Presenting research findings at an academic event"><span>Research communication</span></div>
+  <div class="research-photo"><img src="assets/european-parliament-chest.webp" alt="At the European Parliament during an international engagement"><span>International collaboration</span></div>
+</div>
 
 <section class="section alt" id="leadership"><div class="container"><div class="section-head"><div class="kicker">Leadership &amp; representation</div><h2>Connecting people, representing teams and leading initiatives</h2><p class="lead">Beyond my academic work, I contribute to international student representation, alumni engagement and collaborative initiatives.</p></div>
 <div class="grid">
-<article class="card"><div class="card-top"><img class="org-logo" src="https://www.european-dg-fisma.com/logos/eu/european-parliament.png" alt="European Parliament logo" onerror="this.style.display='none'"><div><h3>Panel Coordinator &amp; Representative of Finland</h3><div class="meta">European Student Assembly 2026 | European Parliament, Strasbourg</div></div></div><p>Served as a Youth Delegate, representing Finland and coordinating a panel at the European Student Assembly, held at the European Parliament in Strasbourg, France (18–23 April 2026). Contributed to discussions on inclusive and sustainable European public transport, including proposals such as “One Journey, One Ticket”.</p></article>
-<article class="card"><div class="card-top"><div class="mark">EM</div><div><h3>International Students &amp; Alumni Coordinator</h3><div class="meta">Erasmus Mundus Association</div></div></div><p>Coordinate student and alumni engagement, community communication and activities, helping strengthen connections across the international Erasmus Mundus community.</p></article>
+<article class="card"><div class="card-top"><img class="org-logo" src="https://commons.wikimedia.org/wiki/Special:FilePath/EP_logo_CMYK_EN.svg" alt="European Parliament logo" onerror="this.style.display='none'"><div><h3>Panel Coordinator &amp; Representative of Finland</h3><div class="meta">European Student Assembly 2026 | European Parliament, Strasbourg</div></div></div><p>Served as a Youth Delegate, representing Finland and coordinating a panel at the European Student Assembly, held at the European Parliament in Strasbourg, France (18–23 April 2026). Contributed to discussions on inclusive and sustainable European public transport, including proposals such as “One Journey, One Ticket”.</p></article>
+<article class="card"><div class="card-top"><img class="org-logo" src="https://static.wixstatic.com/media/21378f_3af6e97d749a42a293cac29f1d0508d8~mv2.png/v1/crop/x_382%2Cy_42%2Cw_1813%2Ch_1491/fill/w_410%2Ch_339%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/Untitled_Artwork%2011.png" alt="Erasmus Mundus Association logo" onerror="this.style.display='none'"><div><h3>International Students &amp; Alumni Coordinator</h3><div class="meta">Erasmus Mundus Association</div></div></div><p>Support engagement and communication across the international Erasmus Mundus student and alumni community.</p></article>
 
 <article class="card"><div class="card-top"><img class="org-logo" src="https://tka.hu/sh_logo_horizontal_color.png" alt="Stipendium Hungaricum logo" onerror="this.style.display='none'"><div><h3>Stipendium Hungaricum Mentor</h3><div class="meta">Hungary</div></div></div><p>Supported incoming scholarship students through peer guidance, shared experience and community support.</p></article>
-<article class="card"><div class="card-top"><div class="mark">MEM</div><div><h3>MEMBMCAT catalyst research project</h3><div class="meta">Åbo Akademi University · Tampere University · Research Council of Finland</div></div></div><p>Contributed to research activities within the MEMBMCAT project, supported by the Research Council of Finland, with collaboration involving Åbo Akademi University and Tampere University.</p><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px"><img class="org-logo" src="https://www.abo.fi/wp-content/uploads/2019/09/AboAkademiUniversity.png" alt="Åbo Akademi University logo" onerror="this.style.display='none'"><img class="org-logo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tampere_University_logo.png" alt="Tampere Universities media bank logo" onerror="this.style.display='none'"><img class="org-logo" src="https://www.helsinki.fi/assets/drupal/styles/16_10_fallback/s3/media-image/Research%20Council%20of%20Finland%20logo.jpg.jpeg?h=7652de0f&amp;itok=3UwF8SPQ" alt="Research Council of Finland logo" onerror="this.style.display='none'"></div></article>
-<article class="card"><div class="card-top"><div class="mark">IPMA</div><div><h3>Project management</h3><div class="meta">IPMA Level C and Level D certifications | Finland</div></div></div><p>IPMA Level C and Level D certifications, supporting structured project coordination and collaborative work. The IPMA Finland mark is represented by the IPMA wordmark.</p></article>
+<article class="card"><div class="card-top"><img class="org-logo" src="https://www.abo.fi/wp-content/uploads/2019/09/AboAkademiUniversity.png" alt="Åbo Akademi University logo" onerror="this.style.display='none'"><div><h3>MEMBMCAT catalyst research project</h3><div class="meta">Åbo Akademi University | Research collaboration</div></div></div><p>Contributed to the MEMBMCAT research project on catalytic methane conversion, supported by the Research Council of Finland.</p><div class="partner-logos" aria-label="Research partners and funder"><img class="org-logo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tampere_University_logo.png" alt="Tampere University logo" onerror="this.style.display='none'"><img class="org-logo" src="https://www.helsinki.fi/assets/drupal/styles/16_10_fallback/s3/media-image/Research%20Council%20of%20Finland%20logo.jpg.jpeg?h=7652de0f&amp;itok=3UwF8SPQ" alt="Research Council of Finland logo" onerror="this.style.display='none'"></div></article>
+<article class="card"><div class="card-top"><div class="ipma-wordmark" aria-label="International Project Management Association">IPMA<span>®</span></div><div><h3>Project management</h3><div class="meta">IPMA Level C and Level D certifications | Finland</div></div></div><p>IPMA Level C and Level D certifications, supporting structured project coordination and collaborative work. The IPMA Finland mark is represented by the IPMA wordmark.</p></article>
 </div></div></section>
 
 <section class="section" id="conferences"><div class="container"><div class="section-head"><div class="kicker">Conferences &amp; scientific communication</div><h2>Conferences, research topics and academic events</h2><p class="lead">A selection of international scientific conferences and academic events, together with the research topics I contributed.</p></div>
 <ul class="event-bullets">
 <li><strong>UCRA4 2026, Unconventional Catalysis, Reactors &amp; Applications</strong> — Åland Islands, Finland (23–26 June 2026). Research topic: Cu-based microporous catalysts for liquid-phase direct oxidation of methane to methanol.</li>
 <li><strong>ChemBio 2026</strong> — Helsinki, Finland (16 April 2026). Research topic: liquid-phase direct oxidation of methane to methanol over mesoporous catalysts, with a focus on pore size.</li>
-<li><strong>EcoBalt International Conference 2025</strong> — Research topic: adsorption of metals and radionuclides by nanoplastics.</li>
+<li><strong>EcoBalt International Conference 2025</strong> — July 2025. Research topic: adsorption of metals and radionuclides by nanoplastics.</li>
 <li><strong>Global Conference on Undergraduate Research (GCURS) 2023</strong> — Rice University, Houston, USA (21–22 October 2023). Research topic: TDI/PEG/PPG-based polyurethane materials.</li>
 <li><strong>Learning &amp; Society Conference 2022</strong> — Eger, Hungary (10–12 November 2022). Research topic: polyurethane crosslinking.</li>
 <li><strong>János Szentágothai Scientific Conference 2022</strong> — Pécs, Hungary (18 March 2022). Topic: artificial intelligence, robotics and recycling.</li>
 </ul>
-</div><p>Hosted and contributed as a speaker at a project meeting, sharing research-related updates and engaging in scientific exchange around catalyst research.</p></div>
 </div></section>
 
-<section class="section alt" id="interests"><div class="container two-col"><div><div class="kicker">Research interests &amp; life beyond research</div><h2>Curiosity drives me, in and outside the lab</h2><p class="lead">I enjoy exploring new places, cultures, ideas and creative activities. Travel and cultural experiences are an important part of how I learn and connect with people.</p></div><div><h3 style="color:var(--navy);margin-top:0">Research interests</h3><div class="tags"><span class="tag">Heterogeneous catalysis</span><span class="tag">Methane valorisation</span><span class="tag">Adsorption &amp; surface chemistry</span><span class="tag">Porous materials</span><span class="tag">Environmental chemistry</span><span class="tag">Circular economy</span><span class="tag">Water treatment</span><span class="tag">Resource recovery</span><span class="tag">Sustainable materials</span><span class="tag">Life-cycle assessment</span><span class="tag">Ocean technology</span><span class="tag">Blue biotechnology</span></div><h3 style="color:var(--navy);margin:28px 0 0">Personal interests</h3><div class="tags"><span class="tag">Travelling</span><span class="tag">Painting</span><span class="tag">Visiting museums</span><span class="tag">Cooking</span></div></div></div></section>
+
 
 <section class="section"><div class="container"><div class="section-head"><div class="kicker">Technical profile</div><h2>Methods, instruments and software</h2></div><div class="grid"><article class="card"><div class="card-top"><div class="mark">01</div><h3>Characterisation &amp; analysis</h3></div><p>XRD, N₂ physisorption (BET), FTIR, UV-Vis, TEM, SEM-EDX, H₂-TPR, solid-state NMR, HPLC and potentiometric titration.</p></article><article class="card"><div class="card-top"><div class="mark">02</div><h3>Experimental research</h3></div><p>Batch adsorption, sorption kinetics and isotherms, gamma spectrometry, catalyst preparation and high-pressure batch reactor experiments.</p></article><article class="card"><div class="card-top"><div class="mark">03</div><h3>Software &amp; engineering</h3></div><p>OriginPro, QtiPlot, MATLAB, Excel, Power BI, Aspen Plus, ChemCAD and AutoCAD.</p></article></div></div></section>
+
+<section class="section alt" id="interests"><div class="container two-col"><div><div class="kicker">Research interests &amp; life beyond research</div><h2>Curiosity drives me, in and outside the lab</h2><p class="lead">I enjoy exploring new places, cultures, ideas and creative activities. Travel and cultural experiences are an important part of how I learn and connect with people.</p></div><div><h3 style="color:var(--navy);margin-top:0">Research interests</h3><div class="tags"><span class="tag">Heterogeneous catalysis</span><span class="tag">Methane valorisation</span><span class="tag">Adsorption &amp; surface chemistry</span><span class="tag">Porous materials</span><span class="tag">Environmental chemistry</span><span class="tag">Circular economy</span><span class="tag">Water treatment</span><span class="tag">Resource recovery</span><span class="tag">Sustainable materials</span><span class="tag">Life-cycle assessment</span><span class="tag">Ocean technology</span><span class="tag">Blue biotechnology</span></div><h3 style="color:var(--navy);margin:28px 0 0">Personal interests</h3><div class="tags"><span class="tag">Travelling</span><span class="tag">Painting</span><span class="tag">Visiting museums</span><span class="tag">Cooking</span></div></div></div>
+<div class="hobby-gallery" aria-label="Travel and personal interests">
+  <figure><img src="assets/travel-trakai.webp" alt="Exploring a historic lakeside castle"><figcaption>Exploring places and history</figcaption></figure>
+  <figure><img src="assets/travel-mountains.webp" alt="Enjoying a mountain landscape"><figcaption>Time outdoors</figcaption></figure>
+  <figure><img src="assets/travel-coast.webp" alt="A coastal landscape during travel"><figcaption>Coastal journeys</figcaption></figure>
+</div>
+</section>
 
 <section class="contact" id="contact"><div class="container two-col"><div><div class="kicker" style="color:#9fe3d6">Contact</div><h2>Let's connect</h2><p>I welcome conversations about doctoral research, collaborative projects, student engagement and opportunities in sustainable chemical and environmental technologies.</p></div><div><p><strong>Email</strong><br><a href="mailto:mehdimilu@gmail.com">mehdimilu@gmail.com</a></p><p><strong>LinkedIn</strong><br><a href="https://www.linkedin.com/in/mehdi-hassan-milu/" target="_blank" rel="noopener">linkedin.com/in/mehdi-hassan-milu</a></p><p><strong>Academic &amp; research profile</strong><br><span style="color:#d5e3ec">Chemical Engineering · Catalysis · Circular Economy · International Leadership</span></p></div></div></section>
 </main><footer class="footer"><div class="container"><span>© 2026 Mehdi Hassan Milu</span><span>Academic · Research · Leadership Portfolio</span></div></footer>
