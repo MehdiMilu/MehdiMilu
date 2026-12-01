@@ -206,8 +206,32 @@ radial-gradient(ellipse at 55% 90%,rgba(150,122,238,.22),transparent 36%);
 animation:glowDrift 15s ease-in-out infinite alternate}
 @media(prefers-reduced-motion:reduce){body:after,.hero:before{animation:none!important}}
 
+
+/* Final requested framing, navigation and ambient motion */
+.hobby-gallery figure:nth-child(2) img{object-position:center 9%}
+
+/* Visible but restrained animated particles and light trails */
+body{position:relative;isolation:isolate}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.32;
+background-image:
+radial-gradient(circle,rgba(49,171,210,.48) 1.3px,transparent 1.8px),
+radial-gradient(circle,rgba(103,125,225,.38) 1px,transparent 1.6px),
+linear-gradient(112deg,transparent 0 42%,rgba(75,177,204,.12) 48%,transparent 55%),
+linear-gradient(68deg,transparent 0 62%,rgba(124,126,220,.10) 68%,transparent 74%);
+background-size:46px 46px,71px 71px,100% 100%,100% 100%;
+background-position:0 0,24px 18px,0 0,0 0;
+animation:particleDrift 34s linear infinite}
+@keyframes particleDrift{
+0%{background-position:0 0,24px 18px,0 0,0 0;transform:translate3d(0,0,0)}
+50%{background-position:23px 15px,0 36px,1.5% -1%, -1% 1%}
+100%{background-position:46px 30px,-24px 54px,3% -2%,-2% 2%}
+}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em}
+.brand-avatar{width:42px;height:42px;object-fit:cover;object-position:center 28%;border-radius:50%;border:2px solid rgba(255,255,255,.82);box-shadow:0 3px 12px rgba(8,38,64,.18)}
+@media(prefers-reduced-motion:reduce){body:before{animation:none!important}}
+
 </style></head><body>
-<header class="site-header"><div class="container nav"><a class="brand" href="#home" aria-label="Home"><img src="assets/mehdi-profile.png" alt="Profile photograph" class="brand-avatar"></a><nav class="nav-links"><a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a><a href="#leadership">Leadership</a><a href="#conferences">Conferences</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav></div></header>
+<header class="site-header"><div class="container nav"><a class="brand" href="#home" aria-label="Home"><img src="assets/mehdi-profile.png" alt="Profile photograph" class="brand-avatar"><span>Mehdi Hassan Milu</span></a><nav class="nav-links"><a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a><a href="#leadership">Leadership</a><a href="#conferences">Conferences</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav></div></header>
 <main>
 <section class="hero" id="home"><div class="container hero-grid"><div><div class="eyebrow">Academic · Research · Leadership Portfolio</div><h1>Welcome to My Academic &amp; Research Portfolio</h1><p class="sub">Mehdi Hassan Milu<br>Chemical Engineer | Erasmus Mundus Graduate | Researcher | International Student Leader</p><p>I am an early-career chemical engineer and Erasmus Mundus graduate with an international academic and research background across Europe. My work and interests connect catalysis, materials science, environmental chemistry and circular economy, alongside active engagement in student representation, international collaboration and community leadership.</p><div class="quote">“Life probably won't take you where you think you want to go, and that's ok!”</div><div class="actions"><a class="button" href="#research">Explore my research</a><a class="button secondary" href="#contact">Let's connect</a></div></div><div class="profile-wrap"><div class="portrait-frame"><img class="portrait" src="assets/mehdi-profile.png" alt="Professional portrait of Mehdi Hassan Milu"></div></div></div></section>
 
@@ -239,7 +263,7 @@ animation:glowDrift 15s ease-in-out infinite alternate}
 
 <div class="container research-photo-row">
   <div class="research-photo"><img src="assets/conference-presentation.webp" alt="Presenting research findings at an academic event"><span>Research communication</span></div>
-  <div class="research-photo"><img src="assets/european-parliament-chest.webp" alt="At the European Parliament during an international engagement"><span>International collaboration</span></div>
+  <div class="research-photo"><img src="assets/conference-presentation.webp" alt="Speaking at an international academic event with participants in the audience"><span>International engagement</span></div>
 </div>
 
 <section class="section alt" id="leadership"><div class="container"><div class="section-head"><div class="kicker">Leadership &amp; representation</div><h2>Connecting people, representing teams and leading initiatives</h2><p class="lead">Beyond my academic work, I contribute to international student representation, alumni engagement and collaborative initiatives.</p></div>
@@ -272,7 +296,6 @@ animation:glowDrift 15s ease-in-out infinite alternate}
   <figure><img src="assets/travel-car.webp" alt="A travel moment beside a blue car"><figcaption>Road trips and exploring</figcaption></figure>
   <figure><img src="assets/travel-trakai.webp" alt="Exploring a historic lakeside castle"><figcaption>Exploring places and history</figcaption></figure>
   <figure><img src="assets/travel-mountains.webp" alt="Enjoying a mountain landscape"><figcaption>Time outdoors</figcaption></figure>
-  <figure><img src="assets/travel-coast.webp" alt="A coastal landscape during travel"><figcaption>Coastal journeys</figcaption></figure>
 </div>
 </section>
 
