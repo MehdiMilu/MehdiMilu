@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110">
+<rect width="420" height="110" rx="8" fill="#fff"/>
+<g transform="translate(12 10)" fill="none" stroke="#00664c" stroke-width="8">
+<circle cx="42" cy="42" r="34" stroke-dasharray="12 7"/>
+<circle cx="42" cy="42" r="23" stroke-dasharray="9 6"/>
+<circle cx="42" cy="42" r="11" fill="#00664c" stroke="none"/>
+</g>
+<text x="105" y="58" font-family="Arial,sans-serif" font-size="46" font-weight="700" fill="#17324d">RCL</text>
+<text x="107" y="82" font-family="Arial,sans-serif" font-size="14" fill="#333">Research Council of Lithuania</text>
+</svg>

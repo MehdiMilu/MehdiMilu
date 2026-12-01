@@ -1,16 +1,9 @@
-MEHDI HASSAN MILU - GITHUB PAGES WEBSITE
+Updated portfolio package
 
-UPLOAD
-1. Create a public GitHub repository named exactly YOUR-GITHUB-USERNAME.github.io
-2. Open the repository and choose Add file > Upload files.
-3. Extract this ZIP on your computer first.
-4. Upload index.html and the assets folder (including mehdi-profile.png) to the repository root.
-5. Commit the changes.
-6. Open Settings > Pages. Under Build and deployment, choose Deploy from a branch, select main and /(root), then Save.
-7. Wait a few minutes and visit https://YOUR-GITHUB-USERNAME.github.io
+Upload/replace index.html and keep the assets folder in the root of your GitHub Pages repository.
+The MEMBMCAT card now features the Åbo Akademi University logo in its heading, with Tampere University and Research Council of Finland logos aligned horizontally below. The Erasmus Mundus Association role uses the blue EMA emblem. Some institutional logos load from their official or hosted public image sources, so an internet connection is required to display them.
 
-IMPORTANT
-- Replace the email placeholder in index.html before or after publishing.
-- This is a public website. Do not upload private information.
-- The WordPress theme is not needed for GitHub Pages.
-- To update content later, open index.html on GitHub, click the pencil icon, edit, and commit changes.
+
+Photo refresh: includes selected compact research, fieldwork and international-engagement photographs in the assets folder.
+
+ORCID profile: https://orcid.org/0009-0001-3680-6626
